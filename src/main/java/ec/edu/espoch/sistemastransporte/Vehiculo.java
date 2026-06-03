@@ -5,10 +5,11 @@
 package ec.edu.espoch.sistemastransporte;
 
 
+
 public abstract class Vehiculo {
-public void transportar(){
+public abstract void transportar();
     
-}
+
 public double calcularDistancia(double velocidad){
     
    return velocidad * 1.0;
@@ -23,4 +24,5 @@ public double calcularDistancia(double velocidad , double tiempo , double eficie
     return (velocidad * tiempo) * eficiencia;
     
 }
+
 }
